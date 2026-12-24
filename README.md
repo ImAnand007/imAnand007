@@ -7,8 +7,8 @@
 
 *Building things with code and capturing moments with a lens.*
 
-[![Instagram](https://www.instagram.com/kumar._.anand_007/)
-[![GitHub followers](https://img.shields.io/github/followers/imanand?style=flat&color=00f5a0&labelColor=0a0a0f)](https://github.com/imanand)
+[![Instagram](https://img.shields.io/badge/Instagram-0a0a0f?style=flat&logo=instagram&logoColor=00f5a0)](https://www.instagram.com/kumar._.anand_007/)
+[![GitHub followers](https://img.shields.io/github/followers/ImAnand007?style=flat&color=00f5a0&labelColor=0a0a0f)](https://github.com/ImAnand007)
 
 </div>
 
@@ -53,11 +53,11 @@ Student anand = {
 
 | Project | Description | Stack |
 |---|---|---|
-| [Jarvis 2.0](https://github.com/imanand/jarvis-2.0) | Voice-activated Python desktop assistant with neon UI | Python, tkinter, pyttsx3 |
-| [DSA Solutions](https://github.com/imanand/dsa-solutions) | Clean C++ solutions to DSA problems with explanations | C++ |
-| [Python Scripts](https://github.com/imanand/python-scripts) | Small useful Python programs and automations | Python |
+| Jarvis 2.0 | Voice-activated Python desktop assistant with neon UI | Python, tkinter, pyttsx3 |
+| DSA Solutions | Clean C++ solutions to DSA problems with explanations | C++ |
+| Python Scripts | Small useful Python programs and automations | Python |
 
-> More projects coming — currently in Month 1 of my [dev roadmap](https://github.com/imanand/imanand)
+> More projects coming — currently in Month 1 of my dev roadmap
 
 ---
 
@@ -65,9 +65,9 @@ Student anand = {
 
 <div align="center">
 
-![Anand's GitHub Stats](https://github-readme-stats.vercel.app/api?username=imanand&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0f&title_color=00f5a0&icon_color=00d9f5&text_color=e0e0f0)
+![Anand's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ImAnand007&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0f&title_color=00f5a0&icon_color=00d9f5&text_color=e0e0f0)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=imanand&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0f&title_color=00f5a0&text_color=e0e0f0)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ImAnand007&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0f&title_color=00f5a0&text_color=e0e0f0)
 
 </div>
 
@@ -84,9 +84,9 @@ My Instagram **frames & functions** is where both worlds meet.
 
 <div align="center">
 
-**Let's connect →** [Instagram](https://www.instagram.com/kumar._.anand_007/) · [Email](kranand1807@gmail.com)
+**Let's connect →** [Instagram](https://www.instagram.com/kumar._.anand_007/) · [Email](mailto:kranand1807@gmail.com)
 
-![Visitor Count](https://komarev.com/ghpvc/?username=imanand&color=00f5a0&style=flat&label=Profile+Views)
+![Visitor Count](https://komarev.com/ghpvc/?username=ImAnand007&color=00f5a0&style=flat&label=Profile+Views)
 
 </div>
 
@@ -104,3 +104,4 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
