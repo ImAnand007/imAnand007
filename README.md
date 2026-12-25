@@ -53,6 +53,7 @@ Student anand = {
 
 | Project | Description | Stack |
 |---|---|---|
+| [Anand Portfolio](https://github.com/ImAnand007/Anand-Portfolio) | [Visit the live website](https://imanand007.github.io/Anand-Portfolio/) to explore my 3D Smart Room, software projects and photography. | JavaScript, Three.js, HTML, CSS |
 | [Jarvis 2.0](https://github.com/imanand/jarvis-2.0) | Voice-activated Python desktop assistant with neon UI | Python, tkinter, pyttsx3 |
 | [DSA Solutions](https://github.com/imanand/dsa-solutions) | Clean C++ solutions to DSA problems with explanations | C++ |
 | [Python Scripts](https://github.com/imanand/python-scripts) | Small useful Python programs and automations | Python |
