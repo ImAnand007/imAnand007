@@ -33,7 +33,7 @@ I enjoy taking a small idea far enough that someone can try it and tell me what 
 | [Jarvis](https://imanand007.github.io/Anand-Portfolio/projects/jarvis/index.html) | Use typed or spoken commands for Windows shortcuts and reminders. | Python · JavaScript · WebView2 |
 | [Compute Ascension](https://github.com/ImAnand007/Compute-Ascension) | Diagnose PC bottlenecks, tune simulated hardware, and grow a chip into a data centre. | Godot · GDScript |
 
-[![Preview of Anand’s interactive portfolio](https://github.com/ImAnand007/Anand-Portfolio/raw/main/.github/portfolio.jpg)](https://imanand007.github.io/Anand-Portfolio/)
+[![Anand Kumar's electric-blue portfolio homepage with eight photographs](https://raw.githubusercontent.com/ImAnand007/Anand-Portfolio/refs/heads/main/.github/portfolio.jpg)](https://imanand007.github.io/Anand-Portfolio/)
 
 ## Tools I use
 
